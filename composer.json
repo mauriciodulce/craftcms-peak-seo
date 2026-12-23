@@ -1,0 +1,36 @@
+{
+    "name": "mauriciodulce/craftcms-peak-seo",
+    "description": "Craft CMS port of Statamic Peak SEO",
+    "type": "craft-plugin",
+    "version": "1.0.0-alpha.1",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Mauricio Dulce",
+            "homepage": "https://github.com/mauriciodulce"
+        },
+        {
+            "name": "Studio 1902",
+            "homepage": "https://github.com/studio1902/statamic-peak-seo"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "craftcms/cms": "^6.0.0-beta.6"
+    },
+    "suggest": {
+        "spatie/browsershot": "Required to generate social images (also needs the puppeteer npm package)."
+    },
+    "autoload": {
+        "psr-4": {
+            "MauricioDulce\\PeakSeo\\": "src/"
+        }
+    },
+    "extra": {
+        "name": "Peak SEO",
+        "handle": "craftcms-peak-seo",
+        "class": "MauricioDulce\\PeakSeo\\Plugin",
+        "developer": "Mauricio Dulce",
+        "developerUrl": "https://github.com/mauriciodulce"
+    }
+}

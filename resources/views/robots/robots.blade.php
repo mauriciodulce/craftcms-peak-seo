@@ -1,0 +1,3 @@
+{!! $robots !!}
+
+Sitemap: {!! $sitemap !!}
